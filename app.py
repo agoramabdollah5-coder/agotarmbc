@@ -113,4 +113,4 @@ if st.session_state.products:
 
     col_a, col_b = st.columns([1, 4])
     with col_a:
-        if st.button("Reset")
+        if st.button("Reset"):
