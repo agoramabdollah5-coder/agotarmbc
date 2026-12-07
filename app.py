@@ -114,4 +114,4 @@ with tab_eval:
             p_img = st.file_uploader("صورة المنتج للتحليل", type=["png", "jpg", "jpeg", "webp"])
 
         with c2:
-            p_buy = st.number_input("سعر الجم�
+            p_buy = st.number_input("Buy Price (MAD)", min_value=0.0, value=80.0, step=1.0)
